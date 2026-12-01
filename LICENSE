@@ -1,0 +1,31 @@
+NotchIsland License
+
+Copyright (c) 2026 NotchIsland contributors. All rights reserved.
+
+You may, free of charge:
+
+1. Download, install and use NotchIsland, for personal or commercial purposes,
+   on any number of your own devices.
+2. Share unmodified copies of the official release downloads, as long as you
+   don't charge for them and keep this license with them.
+3. Read the source code.
+
+You may not, without written permission from the copyright holder:
+
+1. Modify, adapt, translate or create derivative works of NotchIsland or its
+   source code, or distribute such modified versions.
+2. Redistribute the source code, or include any part of it in other software.
+3. Sell, rent, sublicense or otherwise charge for NotchIsland.
+4. Remove or change this license or any copyright notice.
+
+Third-party material keeps its own license: the wallpapers from the Art
+Institute of Chicago (CC0) and NASA (public domain), and the libraries listed
+in the build files, which are used under their own licenses.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
