@@ -9,10 +9,24 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>⬇ Download the latest version</b></a>
+  <a href="#download"><b>⬇ Download</b></a>
 </p>
 
-This repository only holds the downloads. Every version is on the [Releases](../../releases) page, with what's new in it.
+<!-- downloads:start -->
+## Download
+
+Latest version: **1.0.1**
+
+| Device | Download |
+| --- | --- |
+| Mac (macOS 10.15 or later, Apple silicon or Intel) | [NotchIsland-1.0.1.dmg](https://github.com/lolziispolzi/notchisland-releases/releases/download/v1.0.1/NotchIsland-1.0.1.dmg) |
+| Windows PC, most Intel and AMD (x64) | [NotchIsland-Windows-1.0.1-win-x64.zip](https://github.com/lolziispolzi/notchisland-releases/releases/download/v1.0.1/NotchIsland-Windows-1.0.1-win-x64.zip) |
+| Windows PC with Snapdragon (ARM64) | [NotchIsland-Windows-1.0.1-win-arm64.zip](https://github.com/lolziispolzi/notchisland-releases/releases/download/v1.0.1/NotchIsland-Windows-1.0.1-win-arm64.zip) |
+| 32-bit Windows (x86) | [NotchIsland-Windows-1.0.1-win-x86.zip](https://github.com/lolziispolzi/notchisland-releases/releases/download/v1.0.1/NotchIsland-Windows-1.0.1-win-x86.zip) |
+| Android phone (Android 8.0 or later) | [NotchIsland-Android-1.0.1.apk](https://github.com/lolziispolzi/notchisland-releases/releases/download/v1.0.1/NotchIsland-Android-1.0.1.apk) |
+
+[What's new in 1.0.1](https://github.com/lolziispolzi/notchisland-releases/releases/tag/v1.0.1) · [All versions](https://github.com/lolziispolzi/notchisland-releases/releases)
+<!-- downloads:end -->
 
 ## What it does
 
@@ -26,17 +40,9 @@ The island lives at the top of your screen, around the notch or camera, and open
 - Themes, an edge glow in the album's colors, a wallpaper library, and locks for any widget (Touch ID, Windows Hello, or your phone's fingerprint, face or screen lock)
 - On Mac and Windows: volume and brightness on the island, clipboard history, a System widget and dictation into any app
 
-## Which file do I need?
+## Which Windows file do I need?
 
-| You have | Download | Needs |
-| --- | --- | --- |
-| A Mac | `NotchIsland-x.y.z.dmg` | macOS 10.15 Catalina or later, Apple silicon or Intel, with or without a notch |
-| A Windows PC, most Intel and AMD | `NotchIsland-Windows-x.y.z-win-x64.zip` | Windows 10 (1809+) or 11 |
-| A Windows PC with Snapdragon (Copilot+ PCs) | `NotchIsland-Windows-x.y.z-win-arm64.zip` | Windows 10 (1809+) or 11 |
-| 32-bit Windows | `NotchIsland-Windows-x.y.z-win-x86.zip` | Windows 10 (1809+) |
-| An Android phone | `NotchIsland-Android-x.y.z.apk` | Android 8.0 or newer |
-
-Not sure which Windows file? Open **Settings › System › About** and look at **System type**. The wrong one shows "This app can't run on your PC".
+Open **Settings › System › About** and look at **System type**: "x64-based processor" needs **x64**, "ARM-based processor" needs **ARM64**, and a "32-bit operating system" needs **x86**. The wrong one shows "This app can't run on your PC".
 
 ## Install
 
@@ -62,6 +68,10 @@ Not sure which Windows file? Open **Settings › System › About** and look at 
 
 No accounts and no analytics. Settings, notes and files stay on your device. NotchIsland only contacts the services behind its widgets: Open-Meteo (weather), ESPN (scores), LRCLIB (lyrics) and, only when you use a Claude feature, the Anthropic API with your own key.
 
+## Feedback
+
+Found a bug or have an idea? [Open an issue](https://github.com/lolziispolzi/notchisland-releases/issues/new). Say which device and version you use.
+
 ## License
 
-Free to download and use, at home or at work, and to share the official downloads unchanged. Modifying, redistributing or reusing NotchIsland without permission isn't allowed. See [LICENSE](LICENSE).
+The source code isn't public. NotchIsland is free to download and use, at home or at work, and to share the official downloads unchanged. Modifying, redistributing or reusing NotchIsland without permission isn't allowed. See [LICENSE](LICENSE).
