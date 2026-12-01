@@ -40,6 +40,37 @@ The island lives at the top of your screen, around the notch or camera, and open
 - Themes, an edge glow in the album's colors, a wallpaper library, and locks for any widget (Touch ID, Windows Hello, or your phone's fingerprint, face or screen lock)
 - On Mac and Windows: volume and brightness on the island, clipboard history, a System widget and dictation into any app
 
+## Screenshots
+
+### Mac
+
+<p>
+  <img src="screenshots/mac-timer.png" width="49%" alt="Timer on Mac">
+  <img src="screenshots/mac-system.png" width="49%" alt="System widget on Mac">
+</p>
+
+### Windows
+
+<p>
+  <img src="screenshots/windows-weather.png" width="49%" alt="Weather on Windows">
+  <img src="screenshots/windows-sports.png" width="49%" alt="Sports on Windows">
+</p>
+<p>
+  <img src="screenshots/windows-timer.png" width="49%" alt="Timer on Windows">
+  <img src="screenshots/windows-system.png" width="49%" alt="System widget on Windows">
+</p>
+
+### Android
+
+<p>
+  <img src="screenshots/android-sports.png" width="49%" alt="Sports on Android">
+  <img src="screenshots/android-timer.png" width="49%" alt="Timer on Android">
+</p>
+<p>
+  <img src="screenshots/android-ask.png" width="49%" alt="Ask Claude on Android">
+  <img src="screenshots/android-closed-timer.png" width="49%" alt="A running timer on the closed island on Android">
+</p>
+
 ## Which Windows file do I need?
 
 Open **Settings › System › About** and look at **System type**: "x64-based processor" needs **x64**, "ARM-based processor" needs **ARM64**, and a "32-bit operating system" needs **x86**. The wrong one shows "This app can't run on your PC".
