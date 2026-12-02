@@ -15,17 +15,17 @@
 <!-- downloads:start -->
 ## Download
 
-Latest version: **1.0.2**
+Latest version: **1.0.3**
 
 | Device | Download |
 | --- | --- |
-| Mac (macOS 10.15 or later, Apple silicon or Intel) | [NotchIsland-1.0.2.dmg](https://github.com/lolziispolzi/notchisland-releases/releases/download/v1.0.2/NotchIsland-1.0.2.dmg) |
-| Windows PC, most Intel and AMD (x64) | [NotchIsland-Windows-1.0.2-win-x64.zip](https://github.com/lolziispolzi/notchisland-releases/releases/download/v1.0.2/NotchIsland-Windows-1.0.2-win-x64.zip) |
-| Windows PC with Snapdragon (ARM64) | [NotchIsland-Windows-1.0.2-win-arm64.zip](https://github.com/lolziispolzi/notchisland-releases/releases/download/v1.0.2/NotchIsland-Windows-1.0.2-win-arm64.zip) |
-| 32-bit Windows (x86) | [NotchIsland-Windows-1.0.2-win-x86.zip](https://github.com/lolziispolzi/notchisland-releases/releases/download/v1.0.2/NotchIsland-Windows-1.0.2-win-x86.zip) |
-| Android phone (Android 8.0 or later) | [NotchIsland-Android-1.0.2.apk](https://github.com/lolziispolzi/notchisland-releases/releases/download/v1.0.2/NotchIsland-Android-1.0.2.apk) |
+| Mac (macOS 10.15 or later, Apple silicon or Intel) | [NotchIsland-1.0.3.dmg](https://github.com/lolziispolzi/notchisland-releases/releases/download/v1.0.3/NotchIsland-1.0.3.dmg) |
+| Windows PC, most Intel and AMD (x64) | [NotchIsland-Windows-1.0.3-win-x64.zip](https://github.com/lolziispolzi/notchisland-releases/releases/download/v1.0.3/NotchIsland-Windows-1.0.3-win-x64.zip) |
+| Windows PC with Snapdragon (ARM64) | [NotchIsland-Windows-1.0.3-win-arm64.zip](https://github.com/lolziispolzi/notchisland-releases/releases/download/v1.0.3/NotchIsland-Windows-1.0.3-win-arm64.zip) |
+| 32-bit Windows (x86) | [NotchIsland-Windows-1.0.3-win-x86.zip](https://github.com/lolziispolzi/notchisland-releases/releases/download/v1.0.3/NotchIsland-Windows-1.0.3-win-x86.zip) |
+| Android phone (Android 8.0 or later) | [NotchIsland-Android-1.0.3.apk](https://github.com/lolziispolzi/notchisland-releases/releases/download/v1.0.3/NotchIsland-Android-1.0.3.apk) |
 
-[What's new in 1.0.2](https://github.com/lolziispolzi/notchisland-releases/releases/tag/v1.0.2) · [All versions](https://github.com/lolziispolzi/notchisland-releases/releases)
+[What's new in 1.0.3](https://github.com/lolziispolzi/notchisland-releases/releases/tag/v1.0.3) · [All versions](https://github.com/lolziispolzi/notchisland-releases/releases)
 <!-- downloads:end -->
 
 ## What it does
