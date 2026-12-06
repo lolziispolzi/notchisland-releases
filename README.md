@@ -15,17 +15,17 @@
 <!-- downloads:start -->
 ## Download
 
-Latest version: **1.1.0**
+Latest version: **1.1.1**
 
 | Device | Download |
 | --- | --- |
-| Mac (macOS 10.15 or later, Apple silicon or Intel) | [NotchIsland-1.1.0.dmg](https://github.com/lolziispolzi/notchisland-releases/releases/download/v1.1.0/NotchIsland-1.1.0.dmg) |
-| Windows PC, most Intel and AMD (x64) | [NotchIsland-Windows-1.1.0-win-x64.zip](https://github.com/lolziispolzi/notchisland-releases/releases/download/v1.1.0/NotchIsland-Windows-1.1.0-win-x64.zip) |
-| Windows PC with Snapdragon (ARM64) | [NotchIsland-Windows-1.1.0-win-arm64.zip](https://github.com/lolziispolzi/notchisland-releases/releases/download/v1.1.0/NotchIsland-Windows-1.1.0-win-arm64.zip) |
-| 32-bit Windows (x86) | [NotchIsland-Windows-1.1.0-win-x86.zip](https://github.com/lolziispolzi/notchisland-releases/releases/download/v1.1.0/NotchIsland-Windows-1.1.0-win-x86.zip) |
-| Android phone (Android 8.0 or later) | [NotchIsland-Android-1.1.0.apk](https://github.com/lolziispolzi/notchisland-releases/releases/download/v1.1.0/NotchIsland-Android-1.1.0.apk) |
+| Mac (macOS 10.15 or later, Apple silicon or Intel) | [NotchIsland-1.1.1.dmg](https://github.com/lolziispolzi/notchisland-releases/releases/download/v1.1.1/NotchIsland-1.1.1.dmg) |
+| Windows PC, most Intel and AMD (x64) | [NotchIsland-Windows-1.1.1-win-x64.zip](https://github.com/lolziispolzi/notchisland-releases/releases/download/v1.1.1/NotchIsland-Windows-1.1.1-win-x64.zip) |
+| Windows PC with Snapdragon (ARM64) | [NotchIsland-Windows-1.1.1-win-arm64.zip](https://github.com/lolziispolzi/notchisland-releases/releases/download/v1.1.1/NotchIsland-Windows-1.1.1-win-arm64.zip) |
+| 32-bit Windows (x86) | [NotchIsland-Windows-1.1.1-win-x86.zip](https://github.com/lolziispolzi/notchisland-releases/releases/download/v1.1.1/NotchIsland-Windows-1.1.1-win-x86.zip) |
+| Android phone (Android 8.0 or later) | [NotchIsland-Android-1.1.1.apk](https://github.com/lolziispolzi/notchisland-releases/releases/download/v1.1.1/NotchIsland-Android-1.1.1.apk) |
 
-[What's new in 1.1.0](https://github.com/lolziispolzi/notchisland-releases/releases/tag/v1.1.0) · [All versions](https://github.com/lolziispolzi/notchisland-releases/releases)
+[What's new in 1.1.1](https://github.com/lolziispolzi/notchisland-releases/releases/tag/v1.1.1) · [All versions](https://github.com/lolziispolzi/notchisland-releases/releases)
 <!-- downloads:end -->
 
 ## What it does
